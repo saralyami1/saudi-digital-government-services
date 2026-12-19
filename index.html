@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخدمات الحكومية في السعودية | مشروع التقنية الرقمية</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: #f4f6f5;
+      color: #1c1c1c;
+      line-height: 1.85;
+    }
+
+    /* شريط التنقل */
+    nav {
+      background-color: rgba(24, 58, 46, 0.96);
+      backdrop-filter: blur(8px);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 2px solid #c5a059;
+    }
+
+    nav a {
+      color: #f4f6f5;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 7px 18px;
+      border-radius: 25px;
+      transition: all 0.25s ease;
+    }
+
+    nav a:hover {
+      background-color: #c5a059;
+      color: #183a2e;
+    }
+
+    /* الترويسة */
+    header {
+      background: linear-gradient(145deg, #183a2e 0%, #0f241c 100%);
+      color: #f4f6f5;
+      text-align: center;
+      padding: 75px 20px 65px;
+      border-bottom: 4px solid #c5a059;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(197, 160, 89, 0.16);
+      color: #e4c583;
+      border: 1px solid #c5a059;
+      padding: 5px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin: 0 auto 24px;
+      color: #dfeae5;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      background: linear-gradient(135deg, #d8b56c, #b58d3d);
+      color: #183a2e;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px 30px;
+      border-radius: 30px;
+      transition: transform 0.25s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+    }
+
+    /* المحتوى */
+    main {
+      max-width: 920px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: #ffffff;
+      border: 1px solid #dce5e1;
+      border-top: 3px solid #c5a059;
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 6px 18px rgba(15, 36, 28, 0.05);
+    }
+
+    section h2 {
+      color: #183a2e;
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #edf2ef;
+    }
+
+    ol, ul {
+      padding-right: 22px;
+    }
+
+    li {
+      background-color: #f8faf9;
+      border-right: 4px solid #c5a059;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #183a2e;
+    }
+
+    .cta-box {
+      text-align: center;
+      background: linear-gradient(135deg, #eef4f1, #e2ece7);
+    }
+
+    /* التذييل */
+    footer {
+      background-color: #0f241c;
+      color: #f4f6f5;
+      text-align: center;
+      padding: 24px 20px;
+      border-top: 3px solid #c5a059;
+    }
+
+    footer strong {
+      color: #e4c583;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#platforms">أبرز المنصات</a>
+    <a href="#benefits">فوائد التحول الرقمي</a>
+    <a href="#security">الأمان الرقمي</a>
+  </nav>
+
+  <header id="home">
+    <div class="badge">التحول الرقمي في السعودية</div>
+    <h1>الخدمات الحكومية في السعودية</h1>
+    <p>دليل تعريفي مبسط يستعرض أبرز المنصات الرقمية الموحدة التي تتيح إنجاز المعاملات بسرعة وموثوقية.</p>
+    <a href="#platforms" class="btn-gold">استعرض المنصات</a>
+  </header>
+
+  <main>
+    <section id="platforms">
+      <h2>أبرز المنصات والخدمات الحكومية</h2>
+      <ol>
+        <li><span class="highlight">نفاذ (Nafath):</span> بوابة الدخول الموحد والتحقق من الهوية الرقمية للوصول إلى الخدمات الحكومية.</li>
+        <li><span class="highlight">أبشر (Absher):</span> خدمات الأحوال المدنية، الجوازات، المرور، وإدارة المركبات والوثائق.</li>
+        <li><span class="highlight">توكلنا (Tawakkalna):</span> المحفظة الرقمية للوثائق والبطاقات والخدمات اليومية والإشعارات.</li>
+        <li><span class="highlight">قوى (Qiwa) ومدد (Mudad):</span> خدمات العمل والمنشآت، عقود العمل، وحماية الأجور.</li>
+        <li><span class="highlight">ناجز (Najiz) وإيجار (Ejar):</span> الخدمات العدلية والوكالات الإلكترونية وتوثيق عقود الإيجار.</li>
+        <li><span class="highlight">بلدي (Balady) وصحتي:</span> التراخيص البلدية، حجز المواعيد الصحية، والملف الصحي الموحد.</li>
+        <li><span class="highlight">مدرستي وإحسان:</span> المنصات التعليمية والمنصة الوطنية للعمل الخيري والتبرع الموثوق.</li>
+      </ol>
+    </section>
+
+    <section id="benefits">
+      <h2>فوائد التحول الرقمي في الخدمات</h2>
+      <ul>
+        <li><span class="highlight">السرعة والاختصار:</span> إتمام المعاملات عن بُعد وتقليل الحاجة للمراجعة الورقية.</li>
+        <li><span class="highlight">الشفافية والموثوقية:</span> ربط البيانات وتوثيق العقود والهويات إلكترونيًا.</li>
+        <li><span class="highlight">سهولة الوصول:</span> تجربة موحدة تخدم المواطنين والمقيمين والزوار على مدار الساعة.</li>
+      </ul>
+    </section>
+
+    <section id="security" class="cta-box">
+      <h2>الوعي والأمان الرقمي</h2>
+      <p>احرص دائمًا على استخدام الدخول الموحد الموثوق، وتفعيل التحقق الثنائي، وعدم مشاركة رموز التحقق مع أي جهة.</p><br>
+      <a href="#home" class="btn-gold">العودة للأعلى</a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>إعداد الطالبة:</strong> سارة اليامي</p>
+  </footer>
+
+</body>
+</html>
